@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+
+.background {
+  background: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') no-repeat center;
+  background-size: cover;
+  height: 100vh;
+}
+
+
+.overlay {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+
+.login {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  width: 300px;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+
+a {
+  display: block;
+  margin: 10px 0;
+  font-size: 12px;
+  color: black;
+}
+
+
+.entrar {
+  width: 100%;
+  padding: 10px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+@media (max-width: 767px){
+  .login { width: 90%; }
+}
+
+@media (min-width: 768px) and (max-width: 1024px){
+  .login { width: 350px; }
+}
+
+@media (min-width: 1025px){
+  .login { width: 300px; }
+}

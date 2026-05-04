@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* O container principal que coloca os dois lados juntos */
+.login-container {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Lado da Imagem */
+.side-image {
+  flex: 1; /* Ocupa metade da tela */
+  height: 100%;
+}
+
+.side-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Faz a imagem cobrir o espaço sem distorcer */
+}
+
+/* Lado do Formulário */
+.side-form {
+  flex: 1; /* Ocupa a outra metade */
+  display: flex;
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center;     /* Centraliza verticalmente */
+  background-color: #fff;
+  padding: 40px;
+}
+
+.form-content {
+  width: 100%;
+  max-width: 400px; /* Largura máxima do formulário igual à imagem original */
+}
+
+.brand-name {
+  text-align: center;
+  font-family: serif;
+  font-size: 2.8rem;
+  letter-spacing: 10px;
+  margin-bottom: 40px;
+  font-weight: 400;
+}
+
+.form-title {
+  font-family: sans-serif;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.input-box {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.input-box label {
+  display: block;
+  font-size: 0.8rem;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.btn-entrar {
+  width: 100%;
+  padding: 15px;
+  background-color: black;
+  color: white;
+  border: none;
+  font-weight: bold;
+  letter-spacing: 2px;
+  cursor: pointer;
+  margin-top: 20px;
+  text-transform: uppercase;
+}
+
+.forgot-link {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: #333;
+  text-decoration: none;
+  font-size: 0.8rem;
+}
